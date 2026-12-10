@@ -1,0 +1,25 @@
+# Facts — "Never take a baby bird home before you look up"
+
+Every claim in the narration, with its source. Checked 2026-12-10. If a claim isn't in this list, it isn't in the script.
+
+| # | Claim in the script | Source(s) | Notes |
+|---|---|---|---|
+| 1 | Bread can pack into the pouch in its throat (the crop) and kill it | [McGill — orphaned/injured birds](https://unis.mcgill.ca/en/uw/birds/orphaned_injured.html); [Merck Vet Manual](https://www.merckvetmanual.com/veterinary/management-and-nutrition/management-of-the-neonate/care-of-orphaned-native-birds-and-mammals) lists bread and milk as foods not to give | "Throat pouch" = the crop, simplified |
+| 2 | Birds can't digest milk | McGill (birds are lactose intolerant); Merck | |
+| 3 | Water dripped into a baby bird's beak can drown it | [Tufts — healthy baby bird](https://vet.tufts.edu/tufts-wildlife-clinic/found-wildlife/what-do-if-you-found-healthy-baby-bird), [Tufts — sick/injured baby bird](https://vet.tufts.edu/tufts-wildlife-clinic/found-wildlife/what-do-if-you-found-sick-or-injured-baby-bird) ("can easily drown them"); [WDFW](https://wdfw.wa.gov/node/21773): no food or water | |
+| 4 | Warm box: air holes, heating pad on low under half the box, dark and quiet | Tufts (heating pad on low under one end, dark quiet place); [Toronto Wildlife Centre](https://www.torontowildlifecentre.com/wildlife-emergency-rescue-hotline/how-to-help-orphaned-baby-wild-animals/how-to-help-baby-birds/temporary-care/) (LOW, under half the box) | Temporary care only, until a rehabber is reached |
+| 5 | Peeking stresses it, so the lid stays shut | [PetMD — caring for an orphaned bird](https://petmd.com/bird/care/caring-orphaned-bird) | Shown as panic, not a heart-rate number |
+| 6 | Most baby birds found on the ground are fledglings whose parents are still feeding them; taking one is "kidnapping" | [eBird — If You Care, Leave Them There](https://ebird.org/mt/news/if-you-care-leave-them-there-what-to-do-with-young-birds); [USFWS](https://www.fws.gov/story/what-do-if-you-find-baby-bird-injured-or-orphaned-wildlife); [San Diego Humane Society](https://sdhumane.org/resources/fledgling-birds/) ("kidnapping") | |
+| 7 | Fledgling = feathers, stubby tail, hops and grips; it left the nest on purpose and spends a few days on the ground learning to fly | [Audubon](https://www.audubon.org/magazine/when-you-should-and-should-not-rescue-baby-birds); [Cornell All About Birds](https://www.allaboutbirds.org/news/i-found-a-baby-bird-what-do-i-do/); USFWS ("several days on the ground") | Sources range from a day or two to two weeks, so the script says "a few days" |
+| 8 | Touching it won't make the parents reject it; most songbirds barely use smell and know their young by sight and sound | [All About Birds — handling](https://www.allaboutbirds.org/news/if-i-handle-a-baby-bird-will-the-parents-abandon-it/); [Scientific American](https://www.scientificamerican.com/article/fact-or-fiction-birds-abandon-young-at-human-touch/) | Says "most songbirds" (vultures smell well) |
+| 9 | Move it to a low branch / bush out of danger; back off, because parents won't come down while you're close; watch for up to two hours | Audubon (low branch; watch up to two hours); [Tufts — Leave the Bird Alone](https://vet.tufts.edu/tufts-wildlife-clinic/leave-bird-alone) | |
+| 10 | Keep the cat inside for a few days | Tufts; Audubon | |
+| 11 | If a cat catches it, even with no visible wound, it needs care the same day: cat saliva bacteria can kill a bird | [Univ. of Illinois Wildlife Medical Clinic](https://vetmed.illinois.edu/vetmed-wildlife-blog/cuddly-predators-the-dangers-that-cats-inflict-on-wildlife/) (Pasteurella → fatal septicemia, prompt antibiotics) | "Same day" = "promptly"; no hour count claimed |
+| 12 | Nestling = bare/fuzzy, eyes may be closed, can't survive on the ground: put it back in the nest | Audubon; USFWS | |
+| 13 | Backup nest: a berry basket / small container with drainage holes, lined with dry grass, tied in the same tree as close to the old spot as possible; parents find it by its calls | [Tufts — surrogate nest](https://vet.tufts.edu/node/8621); [wildliferehabber.com — renesting](https://wildliferehabber.com/how-renest-wild-nestling-baby-birds) (parents recognize the voice and return to the spot) | |
+| 14 | If no parent within an hour or two, or it's hurt: call a wildlife rehabber | Audubon (about an hour); wildliferehabber.com (don't wait more than ~2 hours) | |
+| 15 | In the US, keeping a wild songbird at home is illegal | [All About Birds — Can I raise a baby bird I found?](https://allaboutbirds.org/news/can-i-raise-a-baby-bird-i-found); [USFWS — MBTA](https://fws.gov/birds/policies-and-regulations/laws-legislations/migratory-bird-treaty-act.php) | Non-native House Sparrow, Starling and Rock Pigeon are exempt; the script says "wild songbird", which is fine as a general line |
+
+## Not used (couldn't verify well enough)
+- An exact hour limit for cat-caught birds (one blog said 24–72 h, unverified).
+- A fixed "back off X feet" distance for birds (the kitten reel's 35 ft doesn't transfer).
